@@ -170,7 +170,7 @@
 <p>The central purpose of this workflow is to connect data validation, model assurance, human accountability, and corrective action within one continuous evaluation process, rather than treating these activities as isolated technical or administrative functions.</p>
 
 <figure>
-  <img src="assets/figure1.png" alt="Figure 1: Integrated Framework Workflow">
+  <img src="/figure1.png" alt="Figure 1: Integrated Framework Workflow">
   <figcaption>Figure 1: Integrated Framework Workflow</figcaption>
 </figure>
 
@@ -187,7 +187,7 @@
 <p>This approach is intended to support the development of reusable technical resources whose effectiveness can be examined across different healthcare environments, while maintaining a continuous process of evaluation, improvement, and dissemination.</p>
 
 <figure>
-  <img src="assets/figure2.png" alt="Figure 2: Development, Dissemination, and Expansion Pathway">
+  <img src="/figure2.png" alt="Figure 2: Development, Dissemination, and Expansion Pathway">
   <figcaption>Figure 2: Development, Dissemination, and Expansion Pathway</figcaption>
 </figure>
 
